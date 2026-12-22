@@ -1,0 +1,9 @@
+material,Tm_C,Tm_rule,k_melt_W_mK,cp_solid_J_kgK,latent_heat_J_kg,provenance
+ABS_NovodurH605,150,Tg+40 (amorphous),0.4,1500,0,"k: Wolff Tab. 5-1; cp: Wolff Tab. 9-1; latent heat 0 (amorphous)"
+ABS_NovodurP2HAT,148,Tg+40 (amorphous),0.4,1500,0,"k: Wolff Tab. 5-1; cp: Wolff Tab. 9-1; latent heat 0 (amorphous)"
+PP_CP393,165,melting point,0.4,2500,0,"Tm: Wolff Tab. 5-1; k: Tab. 5-1; cp: Tab. 9-1 (PP columns swapped back); no separate heat of fusion given, 0 used"
+PP_DR7037_01,157,melting point,0.4,2400,0,"Tm: Wolff Tab. 5-1; k: Tab. 5-1; cp: Tab. 9-1 (PP columns swapped back); no separate heat of fusion given, 0 used"
+ABS_COEX,145,Tg+40 (amorphous; Tg 105 ASSUMED),0.33,1470,0,"k, cp, latent heat: Serdeczny Tab. 4; Tg not reported, 105 C assumed"
+PLA_3DEPremium,155,melting point,0.20,1500,2630,"Serdeczny Tab. 4"
+ABS_CycolacMG94,144.5,Tg+40 (Tg 104.5 DSC),0.17,1381,0,"Colon Quintana Tab. 2 and Sec. 5.1"
+PLA_MatterHackers,150.9,melting point (DSC),0.163,1800,93600,"Colon Quintana Tab. 2 and Sec. 5.1"

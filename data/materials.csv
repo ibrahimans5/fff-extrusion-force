@@ -1,0 +1,9 @@
+material,source,rheo_model,Tref_C,A,B,C,K_ref,n,shift,C1,C2,Ea_J_mol,T_over_Tref,rho_solid,rho_melt,provenance
+ABS_NovodurH605,Wolff_2024,carreau_wlf,240,1575.0,0.049,0.61,,,wlf_ln,24.0,500.0,,False,1050,950,"Wolff Tab. 5-1, 9-1 (cp), datasheet ISO 1183 (rho_s)"
+ABS_NovodurP2HAT,Wolff_2024,carreau_wlf,240,1447.0,0.069,0.57,,,wlf_ln,24.0,500.0,,False,1050,950,"Wolff Tab. 5-1, 9-1 (cp), datasheet ISO 1183 (rho_s)"
+PP_CP393,Wolff_2024,carreau_wlf,240,616.0,0.018,0.8,,,wlf_ln,10.0,400.0,,False,895,900,Wolff Tab. 5-1; Tab. 9-1 PP columns swapped back (rho_s matches datasheet 0.895)
+PP_DR7037_01,Wolff_2024,carreau_wlf,240,291.0,0.01,0.76,,,wlf_ln,10.0,400.0,,False,900,900,Wolff Tab. 5-1; Tab. 9-1 PP columns swapped back (rho_s matches datasheet 0.900)
+PLA_3DEPremium,Serdeczny_2020,powerlaw,200,,,,3508.0,0.48,wlf_ln,10.4,400.0,,True,1250,1070,"Serdeczny Table 3 (no aP), Table 4"
+ABS_COEX,Serdeczny_2020,powerlaw,200,,,,38011.0,0.2,wlf_ln,30.5,500.0,,True,1060,945,"Serdeczny Table 3 (no aP), Table 4"
+ABS_CycolacMG94,Quintana_2021,powerlaw,200,,,,49770.0,0.2847,wlf_log10,3.93791,128.563,,False,1060,954,"Colon Quintana Table 1, Eq. 37, Table 2"
+PLA_MatterHackers,Quintana_2021,powerlaw,200,,,,22060.0,0.4287,arrhenius,,,80574.4,False,1250,1000,"Colon Quintana Table 1, Eq. 36, Table 2"

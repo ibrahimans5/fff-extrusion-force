@@ -1,0 +1,51 @@
+parity_overview.png | all materials | Bellini, RF, hybrid RF, hybrid GP
+fig5style_PP_DR7037_01_W_N1_260C.png | PP_DR7037_01, W_N1, 260C | all six approaches
+fig5style_PP_DR7037_01_W_N2_220C.png | PP_DR7037_01, W_N2, 220C | all six approaches
+fig5style_PP_DR7037_01_W_N3_260C.png | PP_DR7037_01, W_N3, 260C | all six approaches
+fig5style_PP_DR7037_01_W_N4_250C.png | PP_DR7037_01, W_N4, 250C | all six approaches
+fig5style_ABS_NovodurP2HAT_W_N1_250C.png | ABS_NovodurP2HAT, W_N1, 250C | all six approaches
+fig5style_ABS_NovodurP2HAT_W_N2_250C.png | ABS_NovodurP2HAT, W_N2, 250C | all six approaches
+fig5style_ABS_NovodurP2HAT_W_N3_230C.png | ABS_NovodurP2HAT, W_N3, 230C | all six approaches
+fig5style_ABS_NovodurP2HAT_W_N4_240C.png | ABS_NovodurP2HAT, W_N4, 240C | all six approaches
+fig5style_ABS_NovodurH605_W_N1_260C.png | ABS_NovodurH605, W_N1, 260C | all six approaches
+fig5style_ABS_NovodurH605_W_N2_260C.png | ABS_NovodurH605, W_N2, 260C | all six approaches
+fig5style_ABS_NovodurH605_W_N3_240C.png | ABS_NovodurH605, W_N3, 240C | all six approaches
+fig5style_ABS_NovodurH605_W_N4_260C.png | ABS_NovodurH605, W_N4, 260C | all six approaches
+fig5style_PP_CP393_W_N1_250C.png | PP_CP393, W_N1, 250C | all six approaches
+fig5style_PP_CP393_W_N3_240C.png | PP_CP393, W_N3, 240C | all six approaches
+fig5style_PP_CP393_W_N4_230C.png | PP_CP393, W_N4, 230C | all six approaches
+fig5style_ABS_CycolacMG94_Q_V6_0.40_235C.png | ABS_CycolacMG94, Q_V6_0.40, 235C | all six approaches
+fig5style_PLA_MatterHackers_Q_V6_0.40_235C.png | PLA_MatterHackers, Q_V6_0.40, 235C | all six approaches
+fig5style_PLA_3DEPremium_S_V6_0.25_200C.png | PLA_3DEPremium, S_V6_0.25, 200C | all six approaches
+fig5style_PLA_3DEPremium_S_V6_0.40_250C.png | PLA_3DEPremium, S_V6_0.40, 250C | all six approaches
+fig5style_PLA_3DEPremium_S_V6_0.80_200C.png | PLA_3DEPremium, S_V6_0.80, 200C | all six approaches
+fig5style_PLA_3DEPremium_S_Volcano_0.40_200C.png | PLA_3DEPremium, S_Volcano_0.40, 200C | all six approaches
+fig5style_ABS_COEX_S_V6_0.25_200C.png | ABS_COEX, S_V6_0.25, 200C | all six approaches
+fig5style_ABS_COEX_S_V6_0.40_250C.png | ABS_COEX, S_V6_0.40, 250C | all six approaches
+fig5style_ABS_COEX_S_V6_0.80_200C.png | ABS_COEX, S_V6_0.80, 200C | all six approaches
+fig5style_ABS_COEX_S_Volcano_0.40_200C.png | ABS_COEX, S_Volcano_0.40, 200C | all six approaches
+fig1style_PP_DR7037_01_W_N1.png | PP_DR7037_01, W_N1, all temps | Bellini vs measured
+fig1style_PP_DR7037_01_W_N2.png | PP_DR7037_01, W_N2, all temps | Bellini vs measured
+fig1style_PP_DR7037_01_W_N3.png | PP_DR7037_01, W_N3, all temps | Bellini vs measured
+fig1style_PP_DR7037_01_W_N4.png | PP_DR7037_01, W_N4, all temps | Bellini vs measured
+fig1style_ABS_NovodurP2HAT_W_N1.png | ABS_NovodurP2HAT, W_N1, all temps | Bellini vs measured
+fig1style_ABS_NovodurP2HAT_W_N2.png | ABS_NovodurP2HAT, W_N2, all temps | Bellini vs measured
+fig1style_ABS_NovodurP2HAT_W_N3.png | ABS_NovodurP2HAT, W_N3, all temps | Bellini vs measured
+fig1style_ABS_NovodurP2HAT_W_N4.png | ABS_NovodurP2HAT, W_N4, all temps | Bellini vs measured
+fig1style_ABS_NovodurH605_W_N1.png | ABS_NovodurH605, W_N1, all temps | Bellini vs measured
+fig1style_ABS_NovodurH605_W_N2.png | ABS_NovodurH605, W_N2, all temps | Bellini vs measured
+fig1style_ABS_NovodurH605_W_N3.png | ABS_NovodurH605, W_N3, all temps | Bellini vs measured
+fig1style_ABS_NovodurH605_W_N4.png | ABS_NovodurH605, W_N4, all temps | Bellini vs measured
+fig1style_PP_CP393_W_N1.png | PP_CP393, W_N1, all temps | Bellini vs measured
+fig1style_PP_CP393_W_N3.png | PP_CP393, W_N3, all temps | Bellini vs measured
+fig1style_PP_CP393_W_N4.png | PP_CP393, W_N4, all temps | Bellini vs measured
+fig1style_ABS_CycolacMG94_Q_V6_0.40.png | ABS_CycolacMG94, Q_V6_0.40, all temps | Bellini vs measured
+fig1style_PLA_MatterHackers_Q_V6_0.40.png | PLA_MatterHackers, Q_V6_0.40, all temps | Bellini vs measured
+fig1style_PLA_3DEPremium_S_V6_0.25.png | PLA_3DEPremium, S_V6_0.25, all temps | Bellini vs measured
+fig1style_PLA_3DEPremium_S_V6_0.40.png | PLA_3DEPremium, S_V6_0.40, all temps | Bellini vs measured
+fig1style_PLA_3DEPremium_S_V6_0.80.png | PLA_3DEPremium, S_V6_0.80, all temps | Bellini vs measured
+fig1style_PLA_3DEPremium_S_Volcano_0.40.png | PLA_3DEPremium, S_Volcano_0.40, all temps | Bellini vs measured
+fig1style_ABS_COEX_S_V6_0.25.png | ABS_COEX, S_V6_0.25, all temps | Bellini vs measured
+fig1style_ABS_COEX_S_V6_0.40.png | ABS_COEX, S_V6_0.40, all temps | Bellini vs measured
+fig1style_ABS_COEX_S_V6_0.80.png | ABS_COEX, S_V6_0.80, all temps | Bellini vs measured
+fig1style_ABS_COEX_S_Volcano_0.40.png | ABS_COEX, S_Volcano_0.40, all temps | Bellini vs measured
