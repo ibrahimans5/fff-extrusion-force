@@ -22,6 +22,10 @@ The force needed to extrude filament rises roughly linearly with feed rate, then
 
 The question I wanted to answer: given a new filament's rheology and the nozzle geometry, can you predict its extrusion force without printing it first?
 
+![example curve](figures/example_curve.png)
+
+*One measured curve, predicted by models that never saw this material. Bellini follows the linear part but misses the steep rise once melting can't keep up; the hybrid follows both. Error for this curve in brackets.*
+
 ## Data
 
 1,612 force measurements, 8 materials, 3 independent studies:
@@ -42,7 +46,7 @@ Rheology, densities and nozzle geometry come from each paper's own tables. Force
 | 2 | `dataset.py` | the 7 inputs, Bellini force, the correction target, linear/nonlinear label |
 | 3 | `run_lomo.py` | six models, leave-one-material-out with nested tuning |
 | 4 | `score.py` | all metrics |
-| 5 | `plots.py`, `summary_figure.py` | figures |
+| 5 | `plots.py`, `summary_figure.py` | figures (`summary_figure.py` makes the two in this README) |
 
 **Models:** Bellini alone; SVR, Gaussian process and random forest on ln F (no physics); and two hybrids, which predict F = F_Bellini × exp(correction), with the correction learned from ln(F_measured / F_Bellini).
 
