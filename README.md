@@ -24,7 +24,7 @@ The question I wanted to answer: given a new filament's rheology and the nozzle 
 
 ![example curve](figures/example_curve.png)
 
-*One measured curve, predicted by models that never saw this material. Bellini follows the linear part but misses the steep rise once melting can't keep up; the hybrid follows both. Error for this curve in brackets.*
+*One measured curve, predicted by models that never saw this material. Bellini is too low throughout and misses the steep rise once melting can't keep up; the hybrid follows both parts. Error for this curve in brackets.*
 
 ## Data
 
