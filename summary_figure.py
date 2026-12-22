@@ -73,6 +73,6 @@ for app, lab, col, ls in CURVES:
             label=f'{lab} [{msa(d.pred / d.force_N):.0f} %]')
 ax.set_xlabel('Feed rate (mm/s)'); ax.set_ylabel('Force (N)'); ax.set_ylim(bottom=0)
 ax.legend(fontsize=8.5, frameon=False, loc='upper left')
-ax.set_title('ABS Novodur H605, E3D Volcano 0.4 mm nozzle, 240 °C — material not seen in training', fontsize=10)
+ax.set_title('ABS Novodur H605, E3D Volcano 0.4 mm nozzle, 240 °C', fontsize=10)
 fig.savefig(os.path.join(HERE, 'figures', 'example_curve.png'), dpi=150, bbox_inches='tight', pad_inches=0.15)
 print('saved figures/example_curve.png')
